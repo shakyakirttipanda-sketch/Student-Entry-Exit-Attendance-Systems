@@ -1,3 +1,6 @@
-const app = require('../server');
+'use strict';
 
-module.exports = app;
+const decoders = exports;
+
+decoders.der = require('./der');
+decoders.pem = require('./pem');
